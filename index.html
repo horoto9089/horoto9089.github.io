@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horoto - Econometrician & Researcher</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --text-primary: #1a1a1a;
+            --text-secondary: #666;
+            --text-muted: #999;
+            --bg-primary: #ffffff;
+            --bg-secondary: #f8f8f8;
+            --border-color: #e0e0e0;
+            --accent: #2c5aa0;
+            --accent-light: #e8f0fa;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --text-primary: #e0e0e0;
+                --text-secondary: #b0b0b0;
+                --text-muted: #808080;
+                --bg-primary: #1a1a1a;
+                --bg-secondary: #242424;
+                --border-color: #3a3a3a;
+                --accent: #6ba3d4;
+                --accent-light: #1f3a52;
+            }
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen", "Ubuntu", sans-serif;
+            line-height: 1.7;
+            color: var(--text-primary);
+            background-color: var(--bg-primary);
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        /* Header & Navigation */
+        header {
+            border-bottom: 1px solid var(--border-color);
+            padding: 2rem 0;
+            position: sticky;
+            top: 0;
+            background-color: var(--bg-primary);
+            z-index: 100;
+        }
+
+        .header-content {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 20px;
+            font-weight: 600;
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        nav a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            margin-left: 2rem;
+            font-size: 14px;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--accent);
+        }
+
+        /* Main content */
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* Hero section */
+        .hero {
+            padding: 4rem 0;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .hero h1 {
+            font-size: 36px;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: var(--text-primary);
+        }
+
+        .hero .subtitle {
+            font-size: 18px;
+            color: var(--text-secondary);
+            margin-bottom: 1.5rem;
+            max-width: 600px;
+        }
+
+        .hero .bio {
+            color: var(--text-secondary);
+            margin-bottom: 2rem;
+            max-width: 700px;
+        }
+
+        /* Sections */
+        section {
+            padding: 3rem 0;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        section:last-of-type {
+            border-bottom: none;
+        }
+
+        h2 {
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 2rem;
+            color: var(--text-primary);
+            padding-bottom: 1rem;
+            border-bottom: 2px solid var(--accent);
+            display: inline-block;
+        }
+
+        /* Cards */
+        .card {
+            background-color: var(--bg-secondary);
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            border-left: 4px solid var(--accent);
+            border-radius: 4px;
+        }
+
+        .card h3 {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: var(--text-primary);
+        }
+
+        .card .meta {
+            font-size: 14px;
+            color: var(--text-muted);
+            margin-bottom: 1rem;
+        }
+
+        .card p {
+            color: var(--text-secondary);
+            margin-bottom: 0.5rem;
+        }
+
+        .card a {
+            color: var(--accent);
+            text-decoration: none;
+            font-size: 14px;
+            margin-top: 1rem;
+            display: inline-block;
+        }
+
+        .card a:hover {
+            text-decoration: underline;
+        }
+
+        /* Tags */
+        .tags {
+            margin-top: 1rem;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .tag {
+            background-color: var(--accent-light);
+            color: var(--accent);
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 500;
+        }
+
+        /* Research section */
+        .research-item {
+            margin-bottom: 2rem;
+        }
+
+        .research-item h3 {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: var(--text-primary);
+        }
+
+        .research-item .year {
+            font-size: 14px;
+            color: var(--text-muted);
+            margin-bottom: 0.5rem;
+        }
+
+        .research-item p {
+            color: var(--text-secondary);
+            margin-bottom: 0.5rem;
+        }
+
+        /* Footer */
+        footer {
+            padding: 3rem 0;
+            border-top: 1px solid var(--border-color);
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 14px;
+        }
+
+        .footer-links {
+            margin-bottom: 1rem;
+        }
+
+        .footer-links a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            margin: 0 1rem;
+            transition: color 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: var(--accent);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+                gap: 1.5rem;
+            }
+
+            nav a {
+                margin: 0 1rem;
+            }
+
+            .hero h1 {
+                font-size: 28px;
+            }
+
+            .container {
+                padding: 0 1rem;
+            }
+
+            h2 {
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="header-content">
+            <a href="#" class="logo">Horoto</a>
+            <nav>
+                <a href="#research">研究</a>
+                <a href="#teaching">教育</a>
+                <a href="#projects">事業</a>
+                <a href="#contact">連絡先</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Hero Section -->
+        <section class="hero">
+            <h1>Horoto</h1>
+            <p class="subtitle">空間計量経済学研究者・大学院講師</p>
+            <p class="bio">
+                日本の大学院で空間計量経済学の研究と教育に従事しています。空間的重み行列推定、因果推論、離散選択モデルに関心があります。また、農業技術を活用した野生動物被害対策のスタートアップに参画しています。
+            </p>
+        </section>
+
+        <!-- Research Section -->
+        <section id="research">
+            <h2>研究</h2>
+
+            <div class="research-item">
+                <h3>空間的重み行列推定</h3>
+                <p class="year">2024–現在</p>
+                <p>
+                    グラフィカルLASSOを応用した新規の空間的重み行列推定手法を開発しています。空間ラグモデルの残差から精度行列のゼロパターンを推定することで、ρやσ²の値に依存しないW推定が可能です。Pythonのcvxpyとscikit-learnを用いた実装により、理想条件下でF1スコア=1.000を達成。
+                </p>
+                <div class="tags">
+                    <span class="tag">Python</span>
+                    <span class="tag">LASSO</span>
+                    <span class="tag">空間計量経済学</span>
+                    <span class="tag">機械学習</span>
+                </div>
+            </div>
+
+            <div class="research-item">
+                <h3>パラメータ化された空間的重み行列</h3>
+                <p class="year">2024</p>
+                <p>
+                    Tan, Kesina & Elhorst (2025)
+                    の距離減衰関数を用いたQML推定手法を研究しており、従来のLASSO説明が不要な柔軟なアプローチを検討中です。この手法は重み関数の明示的なパラメータ化により解釈可能性が向上します。
+                </p>
+                <div class="tags">
+                    <span class="tag">QML</span>
+                    <span class="tag">距離減衰</span>
+                    <span class="tag">空間権重</span>
+                </div>
+            </div>
+
+            <div class="research-item">
+                <h3>関連研究分野</h3>
+                <p>
+                    空間計量経済学の基礎研究（Anselin, LeSage & Pace, Elhorst ら）から最新の動向まで、幅広い領域を研究しています。因果推論（RCT, DiD, RDD,
+                    IV）や離散選択モデル（Logit, Nested Logit, Probit）の理論と応用にも精通しています。
+                </p>
+            </div>
+        </section>
+
+        <!-- Teaching Section -->
+        <section id="teaching">
+            <h2>教育</h2>
+
+            <div class="card">
+                <h3>大学院講義</h3>
+                <p class="meta">M1・M2レベル</p>
+                <p>
+                    因果推論、離散選択モデル、空間自己相関などの大学院向けコースを担当しています。理論と実装の両面から実践的な理解を促進し、Pythonを活用したハンズオン教育を展開しています。
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>講義教材開発</h3>
+                <p class="meta">Python / Jupyter / Colab</p>
+                <p>
+                    R/spdepベースの空間自己相関教材をPython（PySAL生態系）に移植し、Google Colab対応の実習教材を開発しました。また、インタラクティブなSVG決定木や Chart.js
+                    を用いた因果推論可視化、RDD・RCT解析の動的デモを作成しています。
+                </p>
+                <div class="tags">
+                    <span class="tag">Python</span>
+                    <span class="tag">PySAL</span>
+                    <span class="tag">Jupyter</span>
+                    <span class="tag">可視化</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>プログラミング教育</h3>
+                <p class="meta">初年度学生向け</p>
+                <p>
+                    Pythonプログラミングの基礎的な演習問題を設計・実装しており、実務的なスキル育成を支援しています。
+                </p>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects">
+            <h2>事業・プロジェクト</h2>
+
+            <div class="card">
+                <h3>野生動物被害対策スタートアップ</h3>
+                <p class="meta">共同創業（チームメイト: Daiya）</p>
+                <p>
+                    農業地域の野生動物（イノシシ・シカ等）による被害対策を技術で解決するスタートアップ。衛星DEM・土地被覆データ（国土地理院、JAXA）と iPhone
+                    フォトグラメトリ（Pix4D）を組み合わせた地形モデリング、Circuitscape による経路解析、ドローン・U-Net CNN を用いた動物のトレイル検出を実装しています。
+                </p>
+                <p>
+                    自治体・JA 農協・農家向けの B2G・B2B・B2C モデルを構想し、農業セクターの課題に対する技術的ソリューションを提供しています。
+                </p>
+                <div class="tags">
+                    <span class="tag">GIS</span>
+                    <span class="tag">機械学習</span>
+                    <span class="tag">ドローン</span>
+                    <span class="tag">Circuitscape</span>
+                    <span class="tag">U-Net</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>研究成果の可視化</h3>
+                <p class="meta">GitHub Pages / Quarto / Jupyter</p>
+                <p>
+                    学術的ポートフォリオサイトを構築予定。空間計量経済学の研究成果をインタラクティブな可視化（Quarto + Python）で公開し、学術的透明性と社会還元を実現します。
+                </p>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <h2>連絡先</h2>
+            <div class="card">
+                <p>
+                    研究、教育、プロジェクトに関するお問い合わせはお気軽にお寄せください。
+                </p>
+                <div class="footer-links" style="margin-top: 1.5rem;">
+                    <a href="mailto:your-email@example.com">メール</a>
+                    <a href="https://github.com" target="_blank">GitHub</a>
+                    <a href="https://twitter.com" target="_blank">X / Twitter</a>
+                    <a href="https://orcid.org" target="_blank">ORCID</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-links">
+            <a href="#research">研究</a>
+            <a href="#teaching">教育</a>
+            <a href="#projects">事業</a>
+            <a href="#contact">連絡先</a>
+        </div>
+        <p>&copy; 2024 Horoto. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>
