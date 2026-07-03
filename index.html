@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Horoto - Econometrician & Researcher</title>
+    <title>Hiroto Yamahara - 山原大翔</title>
     <style>
         * {
             margin: 0;
@@ -272,10 +272,11 @@
 <body>
     <header>
         <div class="header-content">
-            <a href="#" class="logo">Horoto</a>
+            <a href="#" class="logo">Hiroto Yamahara</a>
             <nav>
                 <a href="#research">研究</a>
                 <a href="#teaching">教育</a>
+                <a href="#achievements">実績</a>
                 <a href="#projects">事業</a>
                 <a href="#contact">連絡先</a>
             </nav>
@@ -285,10 +286,12 @@
     <main class="container">
         <!-- Hero Section -->
         <section class="hero">
-            <h1>Horoto</h1>
-            <p class="subtitle">空間計量経済学研究者・大学院講師</p>
+            <h1>Hiroto Yamahara 山原大翔</h1>
+            <p class="subtitle">大学院修士２年</p>
             <p class="bio">
-                日本の大学院で空間計量経済学の研究と教育に従事しています。空間的重み行列推定、因果推論、離散選択モデルに関心があります。また、農業技術を活用した野生動物被害対策のスタートアップに参画しています。
+                東北大学情報科学研究科で空間情報科学の研究と教育（学内TA）に従事しています。具体的には、中央アジアの古代シルクロード経路の再現を目的とした数理モデルの研究をしています。
+                そのほか空間データ分析、とくに空間計量経済モデルの空間的重み行列推定に関心があります。また、GISを活用した野生動物被害対策の事業化に向けて活動しており、MiTOHOKU
+                Program（東北大学発ビジネスコンテスト）にて資金を獲得しました。
             </p>
         </section>
 
@@ -297,40 +300,20 @@
             <h2>研究</h2>
 
             <div class="research-item">
-                <h3>空間的重み行列推定</h3>
-                <p class="year">2024–現在</p>
+                <h3>中央アジア古代シルクロード経路の再現</h3>
+                <p class="year">2025–現在</p>
                 <p>
-                    グラフィカルLASSOを応用した新規の空間的重み行列推定手法を開発しています。空間ラグモデルの残差から精度行列のゼロパターンを推定することで、ρやσ²の値に依存しないW推定が可能です。Pythonのcvxpyとscikit-learnを用いた実装により、理想条件下でF1スコア=1.000を達成。
+                    衛星DEMや地形データ、歴史的史料をもとに、中央アジアの古代シルクロード交易路を再現する数理モデルを研究しています。最小コスト経路解析などの空間情報科学的手法を用いて、地形的制約や交易拠点間の移動コストをモデル化し、歴史的経路の推定を行っています。
                 </p>
                 <div class="tags">
-                    <span class="tag">Python</span>
-                    <span class="tag">LASSO</span>
-                    <span class="tag">空間計量経済学</span>
-                    <span class="tag">機械学習</span>
+                    <span class="tag">空間情報科学</span>
+                    <span class="tag">GIS</span>
+                    <span class="tag">経路解析</span>
+                    <span class="tag">歴史地理学</span>
                 </div>
             </div>
 
-            <div class="research-item">
-                <h3>パラメータ化された空間的重み行列</h3>
-                <p class="year">2024</p>
-                <p>
-                    Tan, Kesina & Elhorst (2025)
-                    の距離減衰関数を用いたQML推定手法を研究しており、従来のLASSO説明が不要な柔軟なアプローチを検討中です。この手法は重み関数の明示的なパラメータ化により解釈可能性が向上します。
-                </p>
-                <div class="tags">
-                    <span class="tag">QML</span>
-                    <span class="tag">距離減衰</span>
-                    <span class="tag">空間権重</span>
-                </div>
-            </div>
 
-            <div class="research-item">
-                <h3>関連研究分野</h3>
-                <p>
-                    空間計量経済学の基礎研究（Anselin, LeSage & Pace, Elhorst ら）から最新の動向まで、幅広い領域を研究しています。因果推論（RCT, DiD, RDD,
-                    IV）や離散選択モデル（Logit, Nested Logit, Probit）の理論と応用にも精通しています。
-                </p>
-            </div>
         </section>
 
         <!-- Teaching Section -->
@@ -338,10 +321,10 @@
             <h2>教育</h2>
 
             <div class="card">
-                <h3>大学院講義</h3>
-                <p class="meta">M1・M2レベル</p>
+                <h3>大学院講義TA</h3>
+                <p class="meta">学内ティーチングアシスタント / M1・M2レベル</p>
                 <p>
-                    因果推論、離散選択モデル、空間自己相関などの大学院向けコースを担当しています。理論と実装の両面から実践的な理解を促進し、Pythonを活用したハンズオン教育を展開しています。
+                    因果推論、離散選択モデル、空間計量経済学などの大学院向けコースでTAを務めています。Pythonを活用した教育をサポートしています。
                 </p>
             </div>
 
@@ -349,8 +332,8 @@
                 <h3>講義教材開発</h3>
                 <p class="meta">Python / Jupyter / Colab</p>
                 <p>
-                    R/spdepベースの空間自己相関教材をPython（PySAL生態系）に移植し、Google Colab対応の実習教材を開発しました。また、インタラクティブなSVG決定木や Chart.js
-                    を用いた因果推論可視化、RDD・RCT解析の動的デモを作成しています。
+                    因果推論、離散選択モデルに関する講義資料の作成及び、R/spdepベースの空間自己相関教材をPython（PySAL系）に移植し、Google Colab対応の実習教材を作成しました。
+                    さらに、線形回帰モデルの最小二乗推定を行う動的デモも作成しています。
                 </p>
                 <div class="tags">
                     <span class="tag">Python</span>
@@ -364,8 +347,35 @@
                 <h3>プログラミング教育</h3>
                 <p class="meta">初年度学生向け</p>
                 <p>
-                    Pythonプログラミングの基礎的な演習問題を設計・実装しており、実務的なスキル育成を支援しています。
+                    Pythonプログラミングの基礎的な演習問題を作成しており、初年度学生でも取り組める内容を心がけています。
                 </p>
+            </div>
+        </section>
+
+        <!-- Achievements Section -->
+        <section id="achievements">
+            <h2>実績</h2>
+
+            <div class="card">
+                <h3>学会発表（国内、査読なし）</h3>
+                <p class="meta">口頭発表</p>
+                <p>
+                    山原大翔、藤原直哉「実データを使ったハイキング関数の推定と応用可能性について～詳細な移動経路シミュレーションに向けた実証分析～」、京都大学数理解析研究所（RIMS）共同研究集会、2025年10月
+                </p>
+                <p class="meta" style="margin-top: 1rem;">ポスター発表</p>
+                <p>
+                    山原大翔、藤原直哉、青木高明「シルクロード経路推定における移動状態を考慮したヒツジの移動コスト関数の推定」、ネットワーク科学研究会2025、2026年2月
+                </p>
+                <p>
+                    山原大翔、青木高明、藤原直哉「GIS軌跡データとマルコフ過程モデルに基づくヒツジの移動コスト推定：シルクロード経路の再現に向けて」、第21回ネットワーク生態学シンポジウム、2026年3月
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>受賞・資金獲得</h3>
+                <p><strong>MiTOHOKU Program</strong>（東北大学発ビジネスコンテスト）採択、起業支援資金100万円を獲得</p>
+                <p><strong>学内競争的資金</strong> 50万円 採択（2026年度学生プロジェクト、課題名：「地形・気候・高速交通を統合した都市分布予測モデルの構築」）</p>
+                <p><strong>学内懸賞論文コンクール 優秀賞</strong>（令和4年度、「大学発ベンチャーの立地要因の考察――地域資源の活用に着目して――」）</p>
             </div>
         </section>
 
@@ -374,31 +384,22 @@
             <h2>事業・プロジェクト</h2>
 
             <div class="card">
-                <h3>野生動物被害対策スタートアップ</h3>
-                <p class="meta">共同創業（チームメイト: Daiya）</p>
+                <h3>野生動物被害対策プロジェクト</h3>
+                <p class="meta">起業準備中 / MiTOHOKU Program採択</p>
                 <p>
-                    農業地域の野生動物（イノシシ・シカ等）による被害対策を技術で解決するスタートアップ。衛星DEM・土地被覆データ（国土地理院、JAXA）と iPhone
-                    フォトグラメトリ（Pix4D）を組み合わせた地形モデリング、Circuitscape による経路解析、ドローン・U-Net CNN を用いた動物のトレイル検出を実装しています。
+                    農業地域の野生動物（イノシシ・シカ等）による被害対策を技術で解決するプロジェクトを進めています。衛星DEM・土地被覆データ（国土地理院、JAXA）と iPhoneの LiDAR
+                    を組み合わせた地形モデリングによる動物のトレイル検出を実装しています。
                 </p>
                 <p>
-                    自治体・JA 農協・農家向けの B2G・B2B・B2C モデルを構想し、農業セクターの課題に対する技術的ソリューションを提供しています。
+                    東北大学発ビジネスコンテスト「MiTOHOKU Program」に採択され、起業支援資金100万円を獲得。自治体・JA 農協・農家向けの B2G・B2B・B2C
+                    モデルを構想し、事業化に向けて準備を進めています。
                 </p>
                 <div class="tags">
                     <span class="tag">GIS</span>
                     <span class="tag">機械学習</span>
-                    <span class="tag">ドローン</span>
-                    <span class="tag">Circuitscape</span>
-                    <span class="tag">U-Net</span>
                 </div>
             </div>
 
-            <div class="card">
-                <h3>研究成果の可視化</h3>
-                <p class="meta">GitHub Pages / Quarto / Jupyter</p>
-                <p>
-                    学術的ポートフォリオサイトを構築予定。空間計量経済学の研究成果をインタラクティブな可視化（Quarto + Python）で公開し、学術的透明性と社会還元を実現します。
-                </p>
-            </div>
         </section>
 
         <!-- Contact Section -->
@@ -409,10 +410,8 @@
                     研究、教育、プロジェクトに関するお問い合わせはお気軽にお寄せください。
                 </p>
                 <div class="footer-links" style="margin-top: 1.5rem;">
-                    <a href="mailto:your-email@example.com">メール</a>
-                    <a href="https://github.com" target="_blank">GitHub</a>
-                    <a href="https://twitter.com" target="_blank">X / Twitter</a>
-                    <a href="https://orcid.org" target="_blank">ORCID</a>
+                    <a href="mailto:yamahara.hiroto.s5@dc.tohoku.ac.jp">メール</a>
+                    <a href="https://github.com/horoto9089" target="_blank">GitHub</a>
                 </div>
             </div>
         </section>
@@ -422,10 +421,11 @@
         <div class="footer-links">
             <a href="#research">研究</a>
             <a href="#teaching">教育</a>
+            <a href="#achievements">実績</a>
             <a href="#projects">事業</a>
             <a href="#contact">連絡先</a>
         </div>
-        <p>&copy; 2024 Horoto. All rights reserved.</p>
+        <p>&copy; 2026 Hiroto Yamahara. All rights reserved.</p>
     </footer>
 </body>
 
