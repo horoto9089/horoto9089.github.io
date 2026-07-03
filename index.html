@@ -13,26 +13,26 @@
         }
 
         :root {
-            --text-primary: #1a1a1a;
-            --text-secondary: #666;
-            --text-muted: #999;
+            --text-primary: #1f2937;
+            --text-secondary: #5b6472;
+            --text-muted: #9aa2ad;
             --bg-primary: #ffffff;
-            --bg-secondary: #f8f8f8;
-            --border-color: #e0e0e0;
-            --accent: #2c5aa0;
-            --accent-light: #e8f0fa;
+            --bg-secondary: #f4f8ff;
+            --border-color: #edf1f7;
+            --accent: #3b82f6;
+            --accent-light: #eaf2ff;
         }
 
         @media (prefers-color-scheme: dark) {
             :root {
-                --text-primary: #e0e0e0;
-                --text-secondary: #b0b0b0;
-                --text-muted: #808080;
-                --bg-primary: #1a1a1a;
-                --bg-secondary: #242424;
-                --border-color: #3a3a3a;
-                --accent: #6ba3d4;
-                --accent-light: #1f3a52;
+                --text-primary: #eef1f5;
+                --text-secondary: #a8b0bb;
+                --text-muted: #6b7280;
+                --bg-primary: #15171c;
+                --bg-secondary: #1c202a;
+                --border-color: #262b35;
+                --accent: #60a5fa;
+                --accent-light: #1e2a3f;
             }
         }
 
@@ -50,11 +50,11 @@
 
         /* Header & Navigation */
         header {
-            border-bottom: 1px solid var(--border-color);
-            padding: 2rem 0;
+            padding: 1.5rem 0;
             position: sticky;
             top: 0;
             background-color: var(--bg-primary);
+            box-shadow: 0 1px 0 var(--border-color);
             z-index: 100;
         }
 
@@ -95,8 +95,7 @@
 
         /* Hero section */
         .hero {
-            padding: 4rem 0;
-            border-bottom: 1px solid var(--border-color);
+            padding: 4rem 0 3rem;
         }
 
         .hero h1 {
@@ -121,31 +120,22 @@
 
         /* Sections */
         section {
-            padding: 3rem 0;
-            border-bottom: 1px solid var(--border-color);
-        }
-
-        section:last-of-type {
-            border-bottom: none;
+            padding: 2.5rem 0;
         }
 
         h2 {
-            font-size: 24px;
-            font-weight: 600;
-            margin-bottom: 2rem;
-            color: var(--text-primary);
-            padding-bottom: 1rem;
-            border-bottom: 2px solid var(--accent);
-            display: inline-block;
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 1.75rem;
+            color: var(--accent);
         }
 
         /* Cards */
         .card {
             background-color: var(--bg-secondary);
-            padding: 1.5rem;
-            margin-bottom: 1.5rem;
-            border-left: 4px solid var(--accent);
-            border-radius: 4px;
+            padding: 1.5rem 1.75rem;
+            margin-bottom: 1.25rem;
+            border-radius: 12px;
         }
 
         .card h3 {
@@ -221,7 +211,8 @@
         /* Footer */
         footer {
             padding: 3rem 0;
-            border-top: 1px solid var(--border-color);
+            margin-top: 1rem;
+            background-color: var(--bg-secondary);
             text-align: center;
             color: var(--text-muted);
             font-size: 14px;
@@ -338,7 +329,6 @@
                 <div class="tags">
                     <span class="tag">Python</span>
                     <span class="tag">PySAL</span>
-                    <span class="tag">Jupyter</span>
                     <span class="tag">可視化</span>
                 </div>
             </div>
