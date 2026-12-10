@@ -24,12 +24,40 @@
         h1 {
             font-size: 26px;
             font-weight: normal;
+            line-height: 1.4;
             margin: 0 0 4px;
         }
 
         .affil {
             color: #555;
             margin: 0 0 16px;
+        }
+
+        .profile {
+            display: flex;
+            gap: 24px;
+            align-items: flex-start;
+            margin-bottom: 8px;
+        }
+
+        .profile .text {
+            flex: 1;
+        }
+
+        .profile img {
+            width: 160px;
+            height: auto;
+            flex: none;
+        }
+
+        @media (max-width: 560px) {
+            .profile {
+                flex-direction: column-reverse;
+            }
+
+            .profile img {
+                width: 140px;
+            }
         }
 
         nav {
@@ -87,20 +115,25 @@
 
 <body>
     <div class="wrap">
-        <h1>山原 大翔（Hiroto Yamahara）</h1>
-        <p class="affil">東北大学大学院 情報科学研究科 博士前期課程2年</p>
+        <div class="profile">
+            <div class="text">
+                <h1>山原 大翔（Hiroto Yamahara）</h1>
+                <p class="affil">東北大学大学院 情報科学研究科 博士前期課程2年</p>
 
-        <nav>
-            <a href="#research">研究</a>
-            <a href="#teaching">教育</a>
-            <a href="#achievements">業績</a>
-            <a href="#contact">連絡先</a>
-        </nav>
+                <nav>
+                    <a href="#research">研究</a>
+                    <a href="#teaching">教育</a>
+                    <a href="#achievements">業績</a>
+                    <a href="#contact">連絡先</a>
+                </nav>
 
-        <p>
-            東北大学情報科学研究科で空間情報科学の研究と学内TAに従事しています。人や動物がどのようなメカニズムで経路を形成して移動するのかについて興味があります。
-            現在は、主に中央アジアの古代シルクロード経路の再現を目的とした数理モデルの研究に携わらせていただいています。また、GISを活用した野生動物被害対策や歴史的な街道の分析にも取り組んでいます。
-        </p>
+                <p>
+                    東北大学情報科学研究科で空間情報科学の研究と学内TAに従事しています。人や動物がどのようなメカニズムで経路を形成して移動するのかについて興味があります。
+                    現在は、主に中央アジアの古代シルクロード経路の再現を目的とした数理モデルの研究に携わらせていただいています。また、GISを活用した野生動物被害対策や歴史的な街道の分析にも取り組んでいます。
+                </p>
+            </div>
+            <img src="images/profile.jpg" alt="山原大翔">
+        </div>
 
         <h2 id="research">研究</h2>
 
