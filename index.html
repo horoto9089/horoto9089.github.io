@@ -6,417 +6,144 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hiroto Yamahara - 山原大翔</title>
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        :root {
-            --text-primary: #1f2937;
-            --text-secondary: #5b6472;
-            --text-muted: #9aa2ad;
-            --bg-primary: #ffffff;
-            --bg-secondary: #f4f8ff;
-            --border-color: #edf1f7;
-            --accent: #3b82f6;
-            --accent-light: #eaf2ff;
-        }
-
-        @media (prefers-color-scheme: dark) {
-            :root {
-                --text-primary: #eef1f5;
-                --text-secondary: #a8b0bb;
-                --text-muted: #6b7280;
-                --bg-primary: #15171c;
-                --bg-secondary: #1c202a;
-                --border-color: #262b35;
-                --accent: #60a5fa;
-                --accent-light: #1e2a3f;
-            }
-        }
-
-        html {
-            scroll-behavior: smooth;
-        }
-
         body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen", "Ubuntu", sans-serif;
-            line-height: 1.7;
-            color: var(--text-primary);
-            background-color: var(--bg-primary);
-            transition: background-color 0.3s, color 0.3s;
+            margin: 0;
+            background: #fff;
+            color: #222;
+            font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", Meiryo, sans-serif;
+            font-size: 16px;
+            line-height: 1.8;
         }
 
-        /* Header & Navigation */
-        header {
-            padding: 1.5rem 0;
-            position: sticky;
-            top: 0;
-            background-color: var(--bg-primary);
-            box-shadow: 0 1px 0 var(--border-color);
-            z-index: 100;
-        }
-
-        .header-content {
-            max-width: 1000px;
+        .wrap {
+            max-width: 760px;
             margin: 0 auto;
-            padding: 0 2rem;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
+            padding: 48px 20px 64px;
         }
 
-        .logo {
-            font-size: 20px;
-            font-weight: 600;
-            color: var(--accent);
-            text-decoration: none;
+        h1 {
+            font-size: 26px;
+            font-weight: normal;
+            margin: 0 0 4px;
+        }
+
+        .affil {
+            color: #555;
+            margin: 0 0 16px;
+        }
+
+        nav {
+            font-size: 14px;
+            margin-bottom: 32px;
         }
 
         nav a {
-            color: var(--text-secondary);
-            text-decoration: none;
-            margin-left: 2rem;
-            font-size: 14px;
-            transition: color 0.3s;
+            margin-right: 16px;
         }
 
-        nav a:hover {
-            color: var(--accent);
-        }
-
-        /* Main content */
-        .container {
-            max-width: 1000px;
-            margin: 0 auto;
-            padding: 0 2rem;
-        }
-
-        /* Hero section */
-        .hero {
-            padding: 4rem 0 3rem;
-        }
-
-        .hero h1 {
-            font-size: 36px;
-            font-weight: 600;
-            margin-bottom: 1rem;
-            color: var(--text-primary);
-        }
-
-        .hero .subtitle {
-            font-size: 18px;
-            color: var(--text-secondary);
-            margin-bottom: 1.5rem;
-            max-width: 600px;
-        }
-
-        .hero .bio {
-            color: var(--text-secondary);
-            margin-bottom: 2rem;
-            max-width: 700px;
-        }
-
-        /* Sections */
-        section {
-            padding: 2.5rem 0;
+        a {
+            color: #1a4f9c;
         }
 
         h2 {
-            font-size: 22px;
-            font-weight: 700;
-            margin-bottom: 1.75rem;
-            color: var(--accent);
-        }
-
-        /* Cards */
-        .card {
-            background-color: var(--bg-secondary);
-            padding: 1.5rem 1.75rem;
-            margin-bottom: 1.25rem;
-            border-radius: 12px;
-        }
-
-        .card h3 {
             font-size: 18px;
-            font-weight: 600;
-            margin-bottom: 0.5rem;
-            color: var(--text-primary);
+            font-weight: bold;
+            border-bottom: 1px solid #ccc;
+            padding-bottom: 4px;
+            margin: 40px 0 16px;
         }
 
-        .card .meta {
-            font-size: 14px;
-            color: var(--text-muted);
-            margin-bottom: 1rem;
-        }
-
-        .card p {
-            color: var(--text-secondary);
-            margin-bottom: 0.5rem;
-        }
-
-        .card a {
-            color: var(--accent);
-            text-decoration: none;
-            font-size: 14px;
-            margin-top: 1rem;
-            display: inline-block;
-        }
-
-        .card a:hover {
-            text-decoration: underline;
-        }
-
-        /* Tags */
-        .tags {
-            margin-top: 1rem;
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.5rem;
-        }
-
-        .tag {
-            background-color: var(--accent-light);
-            color: var(--accent);
-            padding: 0.25rem 0.75rem;
-            border-radius: 20px;
-            font-size: 12px;
-            font-weight: 500;
-        }
-
-        /* Research section */
-        .research-item {
-            margin-bottom: 2rem;
-        }
-
-        .research-item h3 {
+        h3 {
             font-size: 16px;
-            font-weight: 600;
-            margin-bottom: 0.5rem;
-            color: var(--text-primary);
+            font-weight: bold;
+            margin: 20px 0 4px;
         }
 
-        .research-item .year {
+        p {
+            margin: 0 0 12px;
+        }
+
+        ul {
+            margin: 0 0 12px;
+            padding-left: 1.4em;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .small {
             font-size: 14px;
-            color: var(--text-muted);
-            margin-bottom: 0.5rem;
+            color: #666;
         }
 
-        .research-item p {
-            color: var(--text-secondary);
-            margin-bottom: 0.5rem;
-        }
-
-        /* Footer */
         footer {
-            padding: 3rem 0;
-            margin-top: 1rem;
-            background-color: var(--bg-secondary);
-            text-align: center;
-            color: var(--text-muted);
-            font-size: 14px;
-        }
-
-        .footer-links {
-            margin-bottom: 1rem;
-        }
-
-        .footer-links a {
-            color: var(--text-secondary);
-            text-decoration: none;
-            margin: 0 1rem;
-            transition: color 0.3s;
-        }
-
-        .footer-links a:hover {
-            color: var(--accent);
-        }
-
-        /* Responsive */
-        @media (max-width: 768px) {
-            .header-content {
-                flex-direction: column;
-                text-align: center;
-                gap: 1.5rem;
-            }
-
-            nav a {
-                margin: 0 1rem;
-            }
-
-            .hero h1 {
-                font-size: 28px;
-            }
-
-            .container {
-                padding: 0 1rem;
-            }
-
-            h2 {
-                font-size: 20px;
-            }
+            margin-top: 48px;
+            font-size: 13px;
+            color: #888;
         }
     </style>
 </head>
 
 <body>
-    <header>
-        <div class="header-content">
-            <a href="#" class="logo">Hiroto Yamahara</a>
-            <nav>
-                <a href="#research">研究</a>
-                <a href="#teaching">教育</a>
-                <a href="#achievements">実績</a>
-                <a href="#projects">事業</a>
-                <a href="#contact">連絡先</a>
-            </nav>
-        </div>
-    </header>
+    <div class="wrap">
+        <h1>山原 大翔（Hiroto Yamahara）</h1>
+        <p class="affil">東北大学大学院 情報科学研究科 博士前期課程2年</p>
 
-    <main class="container">
-        <!-- Hero Section -->
-        <section class="hero">
-            <h1>Hiroto Yamahara 山原大翔</h1>
-            <p class="subtitle">大学院修士２年</p>
-            <p class="bio">
-                東北大学情報科学研究科で空間情報科学の研究と教育（学内TA）に従事しています。具体的には、中央アジアの古代シルクロード経路の再現を目的とした数理モデルの研究をしています。
-                そのほか空間データ分析、とくに空間計量経済モデルの空間的重み行列推定に関心があります。また、GISを活用した野生動物被害対策の事業化に向けて活動しており、MiTOHOKU
-                Program（東北大学発ビジネスコンテスト）にて資金を獲得しました。
-            </p>
-        </section>
-
-        <!-- Research Section -->
-        <section id="research">
-            <h2>研究</h2>
-
-            <div class="research-item">
-                <h3>中央アジア古代シルクロード経路の再現</h3>
-                <p class="year">2025–現在</p>
-                <p>
-                    衛星DEMや地形データ、歴史的史料をもとに、中央アジアの古代シルクロード交易路を再現する数理モデルを研究しています。最小コスト経路解析などの空間情報科学的手法を用いて、地形的制約や交易拠点間の移動コストをモデル化し、歴史的経路の推定を行っています。
-                </p>
-                <div class="tags">
-                    <span class="tag">空間情報科学</span>
-                    <span class="tag">GIS</span>
-                    <span class="tag">経路解析</span>
-                    <span class="tag">歴史地理学</span>
-                </div>
-            </div>
-
-
-        </section>
-
-        <!-- Teaching Section -->
-        <section id="teaching">
-            <h2>教育</h2>
-
-            <div class="card">
-                <h3>大学院講義TA</h3>
-                <p class="meta">学内ティーチングアシスタント / M1・M2レベル</p>
-                <p>
-                    因果推論、離散選択モデル、空間計量経済学などの大学院向けコースでTAを務めています。Pythonを活用した教育をサポートしています。
-                </p>
-            </div>
-
-            <div class="card">
-                <h3>講義教材開発</h3>
-                <p class="meta">Python / Jupyter / Colab</p>
-                <p>
-                    因果推論、離散選択モデルに関する講義資料の作成及び、R/spdepベースの空間自己相関教材をPython（PySAL系）に移植し、Google Colab対応の実習教材を作成しました。
-                    さらに、線形回帰モデルの最小二乗推定を行う動的デモも作成しています。
-                </p>
-                <div class="tags">
-                    <span class="tag">Python</span>
-                    <span class="tag">PySAL</span>
-                    <span class="tag">可視化</span>
-                </div>
-            </div>
-
-            <div class="card">
-                <h3>プログラミング教育</h3>
-                <p class="meta">初年度学生向け</p>
-                <p>
-                    Pythonプログラミングの基礎的な演習問題を作成しており、初年度学生でも取り組める内容を心がけています。
-                </p>
-            </div>
-        </section>
-
-        <!-- Achievements Section -->
-        <section id="achievements">
-            <h2>実績</h2>
-
-            <div class="card">
-                <h3>学会発表（国内、査読なし）</h3>
-                <p class="meta">口頭発表</p>
-                <p>
-                    山原大翔、藤原直哉「実データを使ったハイキング関数の推定と応用可能性について～詳細な移動経路シミュレーションに向けた実証分析～」、京都大学数理解析研究所（RIMS）共同研究集会、2025年10月
-                </p>
-                <p class="meta" style="margin-top: 1rem;">ポスター発表</p>
-                <p>
-                    山原大翔、藤原直哉、青木高明「シルクロード経路推定における移動状態を考慮したヒツジの移動コスト関数の推定」、ネットワーク科学研究会2025、2026年2月
-                </p>
-                <p>
-                    山原大翔、青木高明、藤原直哉「GIS軌跡データとマルコフ過程モデルに基づくヒツジの移動コスト推定：シルクロード経路の再現に向けて」、第21回ネットワーク生態学シンポジウム、2026年3月
-                </p>
-            </div>
-
-            <div class="card">
-                <h3>受賞・資金獲得</h3>
-                <p><strong>MiTOHOKU Program</strong>（東北大学発ビジネスコンテスト）採択、起業支援資金100万円を獲得</p>
-                <p><strong>学内競争的資金</strong> 50万円 採択（2026年度学生プロジェクト、課題名：「地形・気候・高速交通を統合した都市分布予測モデルの構築」）</p>
-                <p><strong>学内懸賞論文コンクール 優秀賞</strong>（令和4年度、「大学発ベンチャーの立地要因の考察――地域資源の活用に着目して――」）</p>
-            </div>
-        </section>
-
-        <!-- Projects Section -->
-        <section id="projects">
-            <h2>事業・プロジェクト</h2>
-
-            <div class="card">
-                <h3>野生動物被害対策プロジェクト</h3>
-                <p class="meta">起業準備中 / MiTOHOKU Program採択</p>
-                <p>
-                    農業地域の野生動物（イノシシ・シカ等）による被害対策を技術で解決するプロジェクトを進めています。衛星DEM・土地被覆データ（国土地理院、JAXA）と iPhoneの LiDAR
-                    を組み合わせた地形モデリングによる動物のトレイル検出を実装しています。
-                </p>
-                <p>
-                    東北大学発ビジネスコンテスト「MiTOHOKU Program」に採択され、起業支援資金100万円を獲得。自治体・JA 農協・農家向けの B2G・B2B・B2C
-                    モデルを構想し、事業化に向けて準備を進めています。
-                </p>
-                <div class="tags">
-                    <span class="tag">GIS</span>
-                    <span class="tag">機械学習</span>
-                </div>
-            </div>
-
-        </section>
-
-        <!-- Contact Section -->
-        <section id="contact">
-            <h2>連絡先</h2>
-            <div class="card">
-                <p>
-                    研究、教育、プロジェクトに関するお問い合わせはお気軽にお寄せください。
-                </p>
-                <div class="footer-links" style="margin-top: 1.5rem;">
-                    <a href="mailto:yamahara.hiroto.s5@dc.tohoku.ac.jp">メール</a>
-                    <a href="https://github.com/horoto9089" target="_blank">GitHub</a>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <div class="footer-links">
+        <nav>
             <a href="#research">研究</a>
             <a href="#teaching">教育</a>
-            <a href="#achievements">実績</a>
-            <a href="#projects">事業</a>
+            <a href="#achievements">業績</a>
             <a href="#contact">連絡先</a>
-        </div>
-        <p>&copy; 2026 Hiroto Yamahara. All rights reserved.</p>
-    </footer>
+        </nav>
+
+        <p>
+            東北大学情報科学研究科で空間情報科学の研究と教育（学内TA）に従事しています。具体的には、中央アジアの古代シルクロード経路の再現を目的とした数理モデルの研究をしています。また、GISを活用した野生動物被害対策の事業化に向けて活動しています。
+        </p>
+
+        <h2 id="research">研究</h2>
+
+        <h3>中央アジア古代シルクロード経路の再現（2025年–現在）</h3>
+        <p>
+            衛星DEMや地形データ、歴史的史料をもとに、中央アジアの古代シルクロード交易路を再現する数理モデルを研究しています。最小コスト経路解析などの空間情報科学的手法を用いて、地形的制約や交易拠点間の移動コストをモデル化し、歴史的経路の推定を行っています。
+        </p>
+        <p class="small">キーワード：空間情報科学、GIS、経路解析、歴史地理学</p>
+
+        <h2 id="teaching">教育</h2>
+
+        <h3>大学院講義TA</h3>
+        <p>
+            因果推論、離散選択モデル、空間計量経済学などの大学院向けコースでTAを務めています。Pythonを活用した教育をサポートしています。
+        </p>
+
+        <h3>プログラミング教育</h3>
+        <p>
+            学部2年生向けに、Pythonプログラミングの基礎的な演習問題を作成しています。
+        </p>
+
+        <h2 id="achievements">業績</h2>
+
+        <h3>学会発表（国内、査読なし）</h3>
+        <ul>
+            <li>山原大翔、藤原直哉「実データを使ったハイキング関数の推定と応用可能性について～詳細な移動経路シミュレーションに向けた実証分析～」、京都大学数理解析研究所（RIMS）共同研究集会、2025年10月（口頭発表）</li>
+            <li>山原大翔、藤原直哉、青木高明「シルクロード経路推定における移動状態を考慮したヒツジの移動コスト関数の推定」、ネットワーク科学研究会2025、2026年2月（ポスター発表）</li>
+            <li>山原大翔、青木高明、藤原直哉「GIS軌跡データとマルコフ過程モデルに基づくヒツジの移動コスト推定：シルクロード経路の再現に向けて」、第21回ネットワーク生態学シンポジウム、2026年3月（ポスター発表）</li>
+        </ul>
+
+        <h3>受賞・資金獲得</h3>
+        <ul>
+            <li>2025年度学内競争資金プロジェクト 50万円 採択（課題名：「地形・気候・高速交通を統合した都市分布予測モデルの構築」）</li>
+            <li>学内懸賞論文コンクール 優秀賞（令和4年度、「大学発ベンチャーの立地要因の考察――地域資源の活用に着目して――」）</li>
+        </ul>
+
+        <h2 id="contact">連絡先</h2>
+        <ul>
+            <li>Email: yamahara.hiroto.s5 [at] dc.tohoku.ac.jp</li>
+            <li>GitHub: <a href="https://github.com/horoto9089">github.com/horoto9089</a></li>
+        </ul>
+
+        <footer>&copy; 2026 Hiroto Yamahara</footer>
+    </div>
 </body>
 
 </html>
